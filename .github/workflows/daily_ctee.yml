@@ -9,9 +9,6 @@ on:
       - viewer/restore_artifacts.py
       - viewer/update_history.py
       - viewer/deploy_pages.py
-  schedule:
-    # Daily 06:00 Asia/Taipei (GitHub scheduled runs may be delayed)
-    - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       mode:
