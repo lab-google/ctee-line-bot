@@ -1,6 +1,6 @@
 # 工商時報每日剪報
 
-正式網站：https://hub-google.github.io/ctee-line-bot/
+正式網站：https://lab-google.github.io/ctee-line-bot/
 
 ## 正式流程
 

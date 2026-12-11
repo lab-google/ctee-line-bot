@@ -1,6 +1,6 @@
 // CTEE-only keyword API. Data source: Supabase; no GitHub/Cloudflare sync.
 // Browser access from the published CTEE GitHub Pages; all database writes stay server-side.
-const ORIGIN = "https://hub-google.github.io";
+const ORIGIN = "https://lab-google.github.io";
 const SUPABASE = Deno.env.get("SUPABASE_URL") || "";
 const SERVICE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
 const ADMIN_PIN_HASH = Deno.env.get("CTEE_ADMIN_PIN_SHA256") ||

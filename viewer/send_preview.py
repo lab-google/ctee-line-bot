@@ -91,7 +91,7 @@ reader_url = "https://liff.line.me/" + liff_id + "?date=" + quote(date, safe="")
 share_link = ("https://liff.line.me/" + share_liff_id +
               "?date=" + quote(date, safe="") + "&count=" + str(count))
 print("[LINE] Verified distinct reader and fast-share LIFF entrypoints", flush=True)
-keyword_url = "https://hub-google.github.io/ctee-line-bot/keywords.html"
+keyword_url = "https://lab-google.github.io/ctee-line-bot/keywords.html"
 
 message = {
     "type": "flex",

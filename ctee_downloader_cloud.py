@@ -22,7 +22,7 @@ LINE_ACCESS_TOKEN = os.getenv("LINE_ACCESS_TOKEN")
 LINE_USER_ID = os.getenv("LINE_USER_ID")
 
 KEYWORDS_API_URL = "https://unapiwajmgqqtdkixaab.supabase.co/functions/v1/ctee-keywords"
-KEYWORDS_EDIT_URL = "https://hub-google.github.io/ctee-line-bot/keywords.html"
+KEYWORDS_EDIT_URL = "https://lab-google.github.io/ctee-line-bot/keywords.html"
 
 def load_keywords():
     """Supabase is the single authoritative keyword source; fail closed on API errors."""
@@ -422,7 +422,7 @@ async def run_worker():
         if date_override and (not strict_scan or os.getenv("CTEE_USE_ARCHIVE_LINKS") == "1"):
             # Use the existing published archive only to discover 11/18 section
             # URLs. Every clipping is still fetched anew from the source site.
-            archive_url = ("https://hub-google.github.io/ctee-line-bot/archive/"
+            archive_url = ("https://lab-google.github.io/ctee-line-bot/archive/"
                            + date_override + "/data.json")
             try:
                 old_manifest = requests.get(archive_url, timeout=15)
